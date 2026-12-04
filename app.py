@@ -87,6 +87,16 @@ ai_model = st.radio(
     ],
     horizontal=True
 )
+st.subheader("Select AI Model")
+
+model = st.selectbox(
+    "Choose your AI Model",
+    [
+        "openai/gpt-oss-20b",
+        "openai/gpt-oss-120b",
+        "qwen/qwen3.8-27b"
+    ]
+)
 if st.button("Generate Response"):
     prompt = """
     You are an intelligent AI Interview Assistant.
