@@ -33,7 +33,7 @@ and difficulty level.
 """
 with st.sidebar:
 
- st.title("👤 My Profile")
+    st.title("👤 My Profile")
 
     with st.expander("Personal Information", expanded=True):
 
@@ -43,11 +43,10 @@ with st.sidebar:
 
         intro = st.text_area(
             "Self Introduction",
-            placeholder="I am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development."
+            placeholder="I am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development"
         )
-        
 
- with st.expander("📁 My Project Details", expanded=False):
+    with st.expander("📁 My Project Details", expanded=False):
 
         project_title = st.text_input("Project Title")
 
@@ -55,6 +54,7 @@ with st.sidebar:
             "Project Description",
             placeholder="Explain your actual project..."
         )
+
 
         technologies = st.text_input(
             "Technologies Used",
