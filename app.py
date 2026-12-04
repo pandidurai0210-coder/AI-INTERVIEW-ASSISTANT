@@ -24,10 +24,6 @@ prompt = f"""
 Role: {role}
 Difficulty: {difficulty}
 
-user_input = st.text_area(
-"Enter Your Interview Topic
-")
-
 Generate a response according to the selected role
 and difficulty level.
 """
