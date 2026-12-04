@@ -37,9 +37,10 @@ with st.sidebar:
         name = st.text_input("PANDI DURAI B")
         year = st.text_input("3RD")
         college = st.text_input("SIT")
-        intro = st.text_area(" am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development.
-        I enjoy learning new technologies, building innovative projects, and solving real-world problems through technology." 
-       )
+        intro = st.text_areaintro = st.text_area(
+    "Self Introduction",
+    value = "I am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development."
+  )
         
 
     with st.expander("📁 Project Description", expanded=False):
