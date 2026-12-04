@@ -47,9 +47,8 @@ with st.sidebar:
     st.title("👤 My Profile")
 
     with st.expander("Personal Information", expanded=True):
-
-      
-        st.name("PANDI DURAI B")
+        name = "PANDI DURAI B"
+        st.title(name)
         year = st.text_input("Year of Study")
         college = st.text_input("College Name")
 
