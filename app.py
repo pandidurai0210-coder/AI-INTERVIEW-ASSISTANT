@@ -71,9 +71,6 @@ Features:
 
         st.success("Response generated successfully!")
         st.write(response)
-
-        st.success("Response generated successfully!")
-        st.write(response)
      
     model = st.radio(
     "Select AI Model",
