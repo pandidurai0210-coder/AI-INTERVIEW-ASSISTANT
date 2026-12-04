@@ -88,7 +88,12 @@ ai_model = st.radio(
     horizontal=True
 )
 if st.button("Generate Response"):
-    # Generate response logic
-    response = generate_response()
-    st.write(response)
+    with st.spinner("AI is generating interview questions and answers..."):
+        try:
+            response = generate_response()
+            st.success("Interview Preparation Generated!")
+            st.markdown(response)
+
+        except Exception as e:
+            st.error(f"Error generating response: {e}")
 
