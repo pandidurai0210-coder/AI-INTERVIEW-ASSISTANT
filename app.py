@@ -76,17 +76,7 @@ with st.sidebar:
             "Key Features",
             placeholder="Enter your project features..."
         )
-st.subheader("AI MODEL 🤖")
 
-ai_model = st.radio(
-    "Select AI Model",
-    [
-        "openai/gpt-oss-20b",
-        "openai/gpt-oss-120b",
-        "qwen/qwen3.8-27b"
-    ],
-    horizontal=True
-)
 st.subheader("Select AI Model")
 
 model = st.selectbox(
