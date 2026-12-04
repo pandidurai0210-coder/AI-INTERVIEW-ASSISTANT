@@ -88,6 +88,6 @@ with st.sidebar:
 
 ai_model = st.radio(
     "Select AI Model",
-    ["OPEN_AI", "QWEN_AI"],
+    ["openai/gpt-oss-20b", "QWEN_AI"],
     horizontal=True
 )
