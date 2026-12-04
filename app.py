@@ -92,9 +92,8 @@ ai_model = st.radio(
     ],
     horizontal=True
 )
-if st.button("Generate Response"):
-
-    else:
+st.button("Generate Response"):
+ 
         with st.spinner("AI is generating your response..."):
 
             response = generate_response(prompt, ai_model)
