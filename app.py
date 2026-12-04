@@ -44,7 +44,7 @@ with st.sidebar:
         
 
     with st.expander("📁 Project Description", expanded=False):
-      project_description = """
+      project_description =( """
 Title: AI Interview Assistant
 
 Description:
@@ -56,14 +56,21 @@ Features:
 2. Difficulty-level selection.
 3. Multiple AI model selection.
 4. Personalized interview preparation.
-"""
- if st.button("Generate Response"):
+""")
+if st.button("Generate Response"):
 
-    with st.spinner("AI is generating your response..."):
-        response = generate_response(prompt)
+    if not user_input:
+        st.warning("Please enter your input.")
 
-    st.success("Response generated successfully!")
-    st.write(response)
+    elif not role:
+        st.warning("Please select your role.")
+
+    else:
+        with st.spinner("AI is generating your response..."):
+            response = generate_response(prompt)
+
+        st.success("Response generated successfully!")
+        st.write(response)
      
     model = st.radio(
     "Select AI Model",
