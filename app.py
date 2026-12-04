@@ -36,13 +36,10 @@ with st.sidebar:
     st.title("User Dashboard")
 
     with st.expander("👤 Your Profile", expanded=True):
-        name = st.text_input("PANDI DURAI B")
-        year = st.text_input("3RD")
-        college = st.text_input("SIT")
-        intro = st.text_areaintro = st.text_area(
-    "Self Introduction",
-    value = "I am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development."
-  )
+        name = st.text_input("Name")
+        year = st.text_input("Year")
+        college = st.text_input("College")
+        intro = st.text_area("Self Introduction")
         
 
     with st.expander("📁 Project Description", expanded=False):
