@@ -56,9 +56,7 @@ with st.sidebar:
             placeholder="Hello, my name is PANDIDURAI.B I am currently pursuing my B.Tech in Artificial Intelligence and Data Science at Sethu Institute of Technology. I am interested in software development and artificial intelligence."
         )
     with st.expander("📁 My Project Details", expanded=False):
-          st.write("Title:
-AI_INTERVIEW_ASSISTANT
-
+          st.write("Title:AI_INTERVIEW_ASSISTANT
 Explanation:
 AI Interview Assistant is an AI-powered application designed to help students prepare for job interviews. It generates interview questions based on the selected job role and difficulty level. It uses AI models such as OpenAI and Qwen to generate intelligent interview questions. It helps students improve their technical knowledge, communication skills and interview confidence.")
 
