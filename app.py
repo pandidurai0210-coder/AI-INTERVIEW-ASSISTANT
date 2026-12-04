@@ -62,11 +62,11 @@ Features:
     if not user_input:
         st.warning("Please enter your input.")
 
-    elif not role:
+       elif not role:
         st.warning("Please select your role.")
 
-    else:
-        with st.spinner("AI is generating your response..."):
+         else:
+          with st.spinner("AI is generating your response..."):
             response = generate_response(prompt)
 
         st.success("Response generated successfully!")
