@@ -94,9 +94,6 @@ ai_model = st.radio(
 )
 if st.button("Generate Response"):
 
-    if not user_input:
-        st.warning("Please enter an interview topic.")
-
     else:
         with st.spinner("AI is generating your response..."):
 
