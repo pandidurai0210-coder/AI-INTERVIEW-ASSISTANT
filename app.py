@@ -105,5 +105,4 @@ if st.button("Generate Response"):
         st.success("Response generated successfully!")
         st.write(response)
 
-)
 
