@@ -88,7 +88,7 @@ ai_model = st.radio(
     [
         "openai/gpt-oss-20b",
         "openai/gpt-oss-120b",
-        "Qwen"
+        "qwen/qwen3.8-27b"
     ],
     horizontal=True
 )
