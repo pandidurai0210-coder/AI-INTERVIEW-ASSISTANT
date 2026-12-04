@@ -44,15 +44,19 @@ with st.sidebar:
         
 
     with st.expander("📁 Project Description", expanded=False):
-        project_description = st.text_area(
-    "Title:
+      project_description = """
+Title: AI Interview Assistant
 
-AI_INTERVIEW ASSISTANT
+Description:
+An AI-powered application that helps students
+prepare for technical and HR interviews.
 
-Explanation:
-
-AI Interview Assistant is an AI-powered application designed to help students prepare for job interviews. It generates interview questions based on the user's profile, skills, and project details. It uses AI models such as OpenAI and Qwen to provide intelligent answers and feedback. It helps users improve their technical knowledge, communication skills, and interview confidence."
-        )
+Features:
+1. AI-generated interview questions.
+2. Difficulty-level selection.
+3. Multiple AI model selection.
+4. Personalized interview preparation.
+"""
      if st.button("Generate Response"):
 
     with st.spinner("AI is generating your response..."):
