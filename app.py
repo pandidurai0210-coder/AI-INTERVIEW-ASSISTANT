@@ -57,13 +57,18 @@ Features:
 3. Multiple AI model selection.
 4. Personalized interview preparation.
 """
-     if st.button("Generate Response"):
+  if st.button("Generate Response"):
 
-    with st.spinner("AI is generating your response..."):
-        response = generate_response(prompt)
+    if not user_input:
+        st.warning("Please enter your input.")
 
-    st.success("Response generated successfully!")
-    st.write(response)
+    else:
+        with st.spinner("Generating response..."):
+
+            response = generate_response(prompt)
+
+        st.success("Response generated successfully!")
+        st.write(response)
      
     model = st.radio(
     "Select AI Model",
