@@ -94,10 +94,14 @@ if st.button("Generate Response"):
         st.success("Response generated successfully!")
         st.write(response)
 with st.sidebar:   
-  st.subheader("AI MODEL 🤖")
+st.subheader("AI MODEL 🤖")
 
 ai_model = st.radio(
-    "Select AI Model",
-    ["openai/gpt-oss-20b", "QWEN_AI"],
-    horizontal=True
+    "Choose Your AI Model",
+    [
+        "openai/gpt-oss-20b",
+        "openai/gpt-oss-120b",
+        "Qwen"
+    ]
+)
 )
