@@ -85,16 +85,12 @@ user_input = st.text_area("Enter Your Interview Topic")
 if st.button("Generate Response"):
 
     if not user_input:
-        st.warning("Please enter an interview topic.")
+        st.warning("Please enter your input.")
 
     else:
-        with st.spinner("AI is generating your response..."):
+        with st.spinner("Generating response..."):
 
-            if ai_model == "openai/gpt-oss-20b":
-                response = generate_openai_response(prompt)
-
-            elif ai_model == "QWEN_AI":
-                response = generate_qwen_response(prompt)
+            response = generate_response(prompt)
 
         st.success("Response generated successfully!")
         st.write(response)
