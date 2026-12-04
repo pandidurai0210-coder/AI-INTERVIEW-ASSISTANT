@@ -81,6 +81,17 @@ with st.sidebar:
             placeholder="Enter your project features..."
         )
 user_input = st.text_area("Enter Your Interview Topic")
+st.subheader("AI MODEL 🤖")
+
+ai_model = st.radio(
+    "Select AI Model",
+    [
+        "openai/gpt-oss-20b",
+        "openai/gpt-oss-120b",
+        "Qwen"
+    ],
+    horizontal=True
+)
 if st.button("Generate Response"):
 
     if not user_input:
@@ -93,15 +104,6 @@ if st.button("Generate Response"):
 
         st.success("Response generated successfully!")
         st.write(response)
-with st.sidebar:   
-   st.subheader("AI MODEL 🤖")
 
-ai_model = st.radio(
-    "Choose Your AI Model",
-    [
-        "openai/gpt-oss-20b",
-        "openai/gpt-oss-120b",
-        "Qwen"
-    ]
 )
 
