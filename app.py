@@ -88,11 +88,32 @@ ai_model = st.radio(
     horizontal=True
 )
 if st.button("Generate Response"):
-    with st.spinner("AI is generating interview questions and answers..."):
+    prompt = """
+    Act as an expert AI Interview Assistant.
+
+    Automatically generate interview preparation content.
+
+    Include:
+    1. Five HR interview questions with answers.
+    2. Five technical interview questions with answers.
+    3. Common fresher interview questions.
+    4. Communication and confidence tips.
+    5. Important interview preparation tips.
+
+    Do not ask the user to enter an interview topic.
+    Generate content automatically for freshers.
+    """
+
+    model = "gemini-2.5-flash"
+
+    with st.spinner("AI is generating interview questions..."):
         try:
-            response = generate_response()
-            st.success("Interview Preparation Generated!")
+            response = generate_response(prompt, model)
+            st.success("Interview preparation generated!")
             st.markdown(response)
+
+        except Exception as e:
+            st.error(f"Error generating response: {e}")
 
         except Exception as e:
             st.error(f"Error generating response: {e}")
