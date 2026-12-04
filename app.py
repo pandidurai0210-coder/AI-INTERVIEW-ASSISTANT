@@ -3,7 +3,7 @@ from groq import Groq
 st.set_page_config (page_title = "ai_interview_assist")
 st.title("❤️‍🩹AI INTERVIEW ASSISTANT❤️‍🩹")
 st.caption("Created by Pandi Durai")
-role = st.selectbox("Job role",["Python developer","Data Analyst","Full stack developer"])
+role = st.selectbox("Job role",["Python developer","Data Analyst","Full stack developer","Java developer","Machine learning engineer"])
 key = st.secrets["GROQ_API_KEY"]
 client = Groq(api_key = key)
 prompt = "Generate 5 interview questions for the role of" + role
@@ -63,27 +63,45 @@ model = st.selectbox(
 )
 if st.button("Generate Response"):
     prompt = """
-    You are an intelligent AI Interview Assistant.
+   You are an intelligent AI Interview Expert.
 
-    Automatically generate interview preparation content
-    without requiring an interview topic.
+    Independently think and identify the FIVE most important
+    interview questions that candidates should prepare for.
 
-    Generate:
-    1. Interview tips and communication skills.
-    2. Five common fresher interview questions.
-    3. Five technical interview questions with answers.
-    4. Five HR interview questions with answers.
-    5. Professional sample answers.
+    Requirements:
 
-    Make the content suitable for college students and freshers.
+    1. Select exactly FIVE questions.
+    2. Think independently and select questions based on
+       interview importance and usefulness.
+    3. Do not use a fixed predefined question list.
+    4. Generate different questions on each request.
+    5. Include a professional sample answer for every question.
+    6. Include a short explanation of why each question matters.
+    7. Choose a suitable mixture of HR, technical,
+       problem-solving and career-related questions.
+    8. Make questions suitable for students and freshers.
+    9. Avoid repeating questions within the same response.
+    10. Use clear and professional language.
+
+    Output format:
+
+    QUESTION 1:
+    Question:
+    Sample Answer:
+    Why It Is Important:
+
+    Continue until QUESTION 5.
+
+    Select the questions yourself. Do not ask the user for a topic.
     """
 
-    with st.spinner(f"Generating using {model}..."):
+    with st.spinner(f"{model} is thinking..."):
         try:
             response = generate_response(prompt, model)
-            st.success("AI Interview Preparation Generated!")
+
+            st.success("Five Important Questions Generated!")
             st.markdown(response)
 
         except Exception as e:
-            st.error(f"Error generating response: {e}")
+            st.error(f"Error generating questions: {e}")
 
