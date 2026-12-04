@@ -83,6 +83,7 @@ if st.button("Generate Response"):
     9. Avoid repeating questions within the same response.
     10. Use clear and professional language.
     11.   Job Role: {job_role}
+          Difficulty Level: {difficulty}
             Requirement: {requirement}
 
             Automatically choose the most suitable
