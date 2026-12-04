@@ -95,11 +95,11 @@ if st.button("Generate Response"):
     without requiring an interview topic.
 
     Generate:
-    1. Five HR interview questions with answers.
-    2. Five technical interview questions with answers.
-    3. Five common fresher interview questions.
-    4. Professional sample answers.
-    5. Interview tips and communication skills.
+    1. Interview tips and communication skills.
+    2. Five common fresher interview questions.
+    3. Five technical interview questions with answers.
+    4. Five HR interview questions with answers.
+    5. Professional sample answers.
 
     Make the content suitable for college students and freshers.
     """
