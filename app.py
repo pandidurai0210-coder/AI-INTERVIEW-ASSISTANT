@@ -37,15 +37,15 @@ with st.sidebar:
 
     with st.expander("Personal Information", expanded=True):
 
-        name = st.text_input("PANDI DURAI B")
-        year = st.text_input("3RD")
-        college = st.text_input("SIT")
+      
+        name = st.text_input("Your Name")
+        year = st.text_input("Year of Study")
+        college = st.text_input("College Name")
 
         intro = st.text_area(
             "Self Introduction",
-            placeholder="I am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development"
+            placeholder="Write your own self introduction..."
         )
-
     with st.expander("📁 My Project Details", expanded=False):
 
         project_title = st.text_input("Project Title")
