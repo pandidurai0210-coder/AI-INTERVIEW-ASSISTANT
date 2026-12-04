@@ -76,7 +76,6 @@ with st.sidebar:
             "Key Features",
             placeholder="Enter your project features..."
         )
-user_input = st.text_area("Enter Your Interview Topic")
 st.subheader("AI MODEL 🤖")
 
 ai_model = st.radio(
