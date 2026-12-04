@@ -73,10 +73,15 @@ if st.button("Generate Response"):
         st.warning("Please enter an interview topic.")
 
     else:
-        with st.spinner("Generating response..."):
-            response = generate_response(prompt)
+        with st.spinner("AI is generating your response..."):
 
-        st.success("Response generated!")
+            if ai_model == "OPEN_AI":
+                response = generate_openai_response(prompt)
+
+            elif ai_model == "QWEN_AI":
+                response = generate_qwen_response(prompt)
+
+        st.success("Response generated successfully!")
         st.write(response)
 with st.sidebar:   
     model = st.radio(
