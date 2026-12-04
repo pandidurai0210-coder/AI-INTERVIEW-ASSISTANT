@@ -75,7 +75,7 @@ if st.button("Generate Response"):
     else:
         with st.spinner("AI is generating your response..."):
 
-            if ai_model == "OPEN_AI":
+            if ai_model == "openai/gpt-oss-20b":
                 response = generate_openai_response(prompt)
 
             elif ai_model == "QWEN_AI":
