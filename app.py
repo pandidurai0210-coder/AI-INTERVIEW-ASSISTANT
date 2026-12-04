@@ -33,32 +33,38 @@ and difficulty level.
 """
 with st.sidebar:
 
-    st.title("User Dashboard")
+ st.title("👤 My Profile")
 
-    with st.expander("👤 Your Profile", expanded=True):
-        name = st.text_input("Name")
-        year = st.text_input("Year")
-        college = st.text_input("College")
-        intro = st.text_area("Self Introduction")
+    with st.expander("Personal Information", expanded=True):
+
+        name = st.text_input("PANDI DURAI B")
+        year = st.text_input("3RD")
+        college = st.text_input("SIT")
+
+        intro = st.text_area(
+            "Self Introduction",
+            placeholder="I am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development."
+        )
         
 
-with st.expander("📁 Project Description", expanded=False):
+ with st.expander("📁 My Project Details", expanded=False):
 
-    project_description = st.text_area(
-        "Enter Your Project Description",
-        value="""Title: AI Interview Assistant
+        project_title = st.text_input("Project Title")
 
-Description:
-An AI-powered application that helps students
-prepare for technical and HR interviews.
+        project_description = st.text_area(
+            "Project Description",
+            placeholder="Explain your actual project..."
+        )
 
-Features:
-1. AI-generated interview questions.
-2. Difficulty-level selection.
-3. Multiple AI model selection.
-4. Personalized interview preparation.""",
-        height=250
-    )
+        technologies = st.text_input(
+            "Technologies Used",
+            placeholder="Python, AI, ML, Streamlit..."
+        )
+
+        key_features = st.text_area(
+            "Key Features",
+            placeholder="Enter your project features..."
+        )
 if st.button("Generate Response"):
 
     if not user_input:
