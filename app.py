@@ -82,8 +82,12 @@ if st.button("Generate Response"):
     8. Make questions suitable for students and freshers.
     9. Avoid repeating questions within the same response.
     10. Use clear and professional language.
-    11. Add the programming file also.
+    11.  Generate a complete working {language} program
+            based on this requirement: {requirement}
 
+            Include complete code, proper logic,
+            sample input, actual expected output,
+            and brief explanation.
     Output format:
 
     QUESTION 1:
