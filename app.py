@@ -49,7 +49,7 @@ with st.sidebar:
     with st.expander("Personal Information", expanded=True):
 
       
-        name = PANDI DURAI B
+        name = "PANDI DURAI B"
         year = st.text_input("Year of Study")
         college = st.text_input("College Name")
 
