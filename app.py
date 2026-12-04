@@ -70,23 +70,19 @@ user_input = st.text_area("Enter Your Interview Topic")
 if st.button("Generate Response"):
 
     if not user_input:
-        st.warning("Please enter your input.")
-
-    elif not role:
-        st.warning("Please select your role.")
+        st.warning("Please enter an interview topic.")
 
     else:
-        with st.spinner("AI is generating your response..."):
+        with st.spinner("Generating response..."):
             response = generate_response(prompt)
 
-        st.success("Response generated successfully!")
+        st.success("Response generated!")
         st.write(response)
 with st.sidebar:   
     model = st.radio(
     "Select AI Model",
     [
-        "GPT-4o",
-        "GPT-4.1-mini",
-        "Qwen"
+        "OPEN_AI",
+        "Qwen_AI"
     ]
 )
