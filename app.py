@@ -42,9 +42,11 @@ with st.sidebar:
         intro = st.text_area("Self Introduction")
         
 
-    with st.expander("📁 Project Description", expanded=False):
-      project_description =( """
-Title: AI Interview Assistant
+with st.expander("📁 Project Description", expanded=False):
+
+    project_description = st.text_area(
+        "Enter Your Project Description",
+        value="""Title: AI Interview Assistant
 
 Description:
 An AI-powered application that helps students
@@ -54,8 +56,9 @@ Features:
 1. AI-generated interview questions.
 2. Difficulty-level selection.
 3. Multiple AI model selection.
-4. Personalized interview preparation.
-""")
+4. Personalized interview preparation.""",
+        height=250
+    )
 if st.button("Generate Response"):
 
     if not user_input:
