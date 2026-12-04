@@ -16,3 +16,55 @@ if st.button("Generate response"):
   temperature = 0.7)
  output = response.choices[0].message.content
  st.write(output)
+difficulty = st.selectbox(
+    "Select Difficulty",
+    ["Beginner", "Intermediate", "Advanced"]
+)
+prompt = f"""
+Role: {role}
+Difficulty: {difficulty}
+
+User Input: {user_input}
+
+Generate a response according to the selected role
+and difficulty level.
+"""
+with st.sidebar:
+
+    st.title("User Dashboard")
+
+    with st.expander("👤 Your Profile", expanded=True):
+        name = st.text_input("PANDI DURAI B")
+        year = st.text_input("3RD")
+        college = st.text_input("SIT")
+        intro = st.text_area(" am an enthusiastic engineering student interested in AI, Machine Learning, IoT, and software development.
+        I enjoy learning new technologies, building innovative projects, and solving real-world problems through technology." 
+       )
+        
+
+    with st.expander("📁 Project Description", expanded=False):
+        project_description = st.text_area(
+    "Title:
+
+AI_INTERVIEW ASSISTANT
+
+Explanation:
+
+AI Interview Assistant is an AI-powered application designed to help students prepare for job interviews. It generates interview questions based on the user's profile, skills, and project details. It uses AI models such as OpenAI and Qwen to provide intelligent answers and feedback. It helps users improve their technical knowledge, communication skills, and interview confidence."
+        )
+     if st.button("Generate Response"):
+
+    with st.spinner("AI is generating your response..."):
+        response = generate_response(prompt)
+
+    st.success("Response generated successfully!")
+    st.write(response)
+     
+    model = st.radio(
+    "Select AI Model",
+    [
+        "GPT-4o",
+        "GPT-4.1-mini",
+        "Qwen"
+    ]
+)
