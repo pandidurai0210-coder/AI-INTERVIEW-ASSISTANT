@@ -94,7 +94,7 @@ if st.button("Generate Response"):
         st.success("Response generated successfully!")
         st.write(response)
 with st.sidebar:   
-st.subheader("AI MODEL 🤖")
+   st.subheader("AI MODEL 🤖")
 
 ai_model = st.radio(
     "Choose Your AI Model",
