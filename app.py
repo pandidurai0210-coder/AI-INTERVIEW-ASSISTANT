@@ -65,6 +65,8 @@ with st.sidebar:
             "Key Features",
             placeholder="Enter your project features..."
         )
+user_input = st.text_area("Enter Your Interview Topic")
+
 if st.button("Generate Response"):
 
     if not user_input:
