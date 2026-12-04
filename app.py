@@ -59,16 +59,6 @@ with st.sidebar:
           st.write("Title:AI_INTERVIEW_ASSISTANT")
 st.write("Explanation:AI Interview Assistant is an AI-powered application designed to help students prepare for job interviews. It generates interview questions based on the selected job role and difficulty level. It uses AI models such as OpenAI and Qwen to generate intelligent interview questions. It helps students improve their technical knowledge, communication skills and interview confidence.")
 
-        technologies = st.text_input(
-            "Technologies Used",
-            placeholder="Python, AI, ML, Streamlit..."
-        )
-
-        key_features = st.text_area(
-            "Key Features",
-            placeholder="Enter your project features..."
-        )
-
 st.subheader("Select AI Model")
 
 model = st.selectbox(
