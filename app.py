@@ -81,7 +81,7 @@ if st.button("Generate Response"):
 
         st.success("Response generated successfully!")
         st.write(response)
-     
+with st.sidebar:   
     model = st.radio(
     "Select AI Model",
     [
