@@ -7,10 +7,7 @@ role = st.selectbox("Job role",["Python developer","Data Analyst","Full stack de
 key = st.secrets["GROQ_API_KEY"]
 client = Groq(api_key = key)
 prompt = "Generate 5 interview questions for the role of" + role
- response = client.chat.completions.create(
-   model = "openai/gpt-oss-20b",
 
- st.write(output)
 difficulty = st.selectbox(
     "Select Difficulty",
     ["Beginner", "Intermediate", "Advanced"]
