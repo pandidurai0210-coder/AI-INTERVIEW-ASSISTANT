@@ -47,22 +47,20 @@ with st.sidebar:
     st.title("👤 My Profile")
 
     with st.expander("Personal Information", expanded=True):
-        st.write("NAME: PANDI DURAI B")
-        year = st.text_input("Year of Study")
-        college = st.text_input("College Name")
-
+        st.write("NAME:PANDI DURAI B")
+        st.write("AGE:22") 
+        st.write("YEAR:3RD")
+        st.write("COLLEGE:SIT")
         intro = st.text_area(
-            "Self Introduction",
-            placeholder="Write your own self introduction..."
+            "SELF INTRODUCTION",
+            placeholder="Hello, my name is PANDIDURAI.B I am currently pursuing my B.Tech in Artificial Intelligence and Data Science at Sethu Institute of Technology. I am interested in software development and artificial intelligence."
         )
     with st.expander("📁 My Project Details", expanded=False):
+          st.write("Title:
+AI_INTERVIEW_ASSISTANT
 
-        project_title = st.text_input("Project Title")
-
-        project_description = st.text_area(
-            "Project Description",
-            placeholder="Explain your actual project..."
-        )
+Explanation:
+AI Interview Assistant is an AI-powered application designed to help students prepare for job interviews. It generates interview questions based on the selected job role and difficulty level. It uses AI models such as OpenAI and Qwen to generate intelligent interview questions. It helps students improve their technical knowledge, communication skills and interview confidence.")
 
 
         technologies = st.text_input(
